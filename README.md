@@ -1,5 +1,7 @@
 # E-commerce Performance Lab API
 
+> **Testes de performance com K6:** veja [k6/README.md](k6/README.md).
+
 API REST local para aulas de testes de performance com k6 e JMeter. A aplicação usa Node.js, Express e armazenamento exclusivamente em memória; não depende de banco de dados nem de serviços externos. Os dados iniciais são criados novamente a cada inicialização.
 
 ## Requisitos e instalação

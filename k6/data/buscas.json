@@ -1,0 +1,12 @@
+[
+  { "termo": "Notebook", "categoria": "Electronics", "quantidade": 1 },
+  { "termo": "Smartphone", "categoria": "Computers", "quantidade": 2 },
+  { "termo": "Headphone", "categoria": "Smartphones", "quantidade": 1 },
+  { "termo": "Keyboard", "categoria": "Gaming", "quantidade": 2 },
+  { "termo": "Monitor", "categoria": "Books", "quantidade": 1 },
+  { "termo": "JavaScript", "categoria": "Home", "quantidade": 3 },
+  { "termo": "Cadeira", "categoria": "Sports", "quantidade": 1 },
+  { "termo": "Camera", "categoria": "Audio", "quantidade": 1 },
+  { "termo": "Smart TV", "categoria": "Kitchen", "quantidade": 1 },
+  { "termo": "Running", "categoria": "Fashion", "quantidade": 2 }
+]
